@@ -1,0 +1,9 @@
+name: untitled1
+version: '1.0-SNAPSHOT'
+main: com.oshnetwork.untitled1.Untitled1
+api-version: '1.21'
+commands:
+  register:
+    description: Sisteme kayit olmanizi saglar.
+    usage: /register <sifre> <sifre>
+    aliases: [ reg, kayit ] # /reg veya /kayit yazarak da calisir
